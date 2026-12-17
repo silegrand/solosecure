@@ -6,6 +6,14 @@
 <title>Solo Secure USA | Mobile Surveillance Units and Tower OS</title>
 <meta name="description" content="Solo Secure USA brings solar-powered mobile surveillance units and the Tower OS fleet platform to the United States, from Port St. Lucie, Florida. Our US website is on its way.">
 <link rel="canonical" href="https://www.solo-secure.com/">
+<link rel="alternate" hreflang="en-us" href="https://www.solo-secure.com/">
+<link rel="alternate" hreflang="en" href="https://www.solosecure.tech/">
+<link rel="alternate" hreflang="x-default" href="https://www.solosecure.tech/">
+<meta name="geo.region" content="US-FL">
+<meta name="geo.placename" content="Port St. Lucie, Florida, United States">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Solo Secure USA">
+<link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Solo Secure USA">
@@ -28,21 +36,81 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Solo Secure Technologies USA, Inc.",
-  "url": "https://www.solo-secure.com/",
-  "sameAs": ["https://www.linkedin.com/company/100656950/"],
-  "email": "contactus@solosecure.group",
-  "telephone": "+1-561-293-7022",
-  "parentOrganization": {"@type": "Organization", "name": "Solo Secure Group Limited", "url": "https://www.solosecure.tech/"},
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "12070 SW Tom Mackie Blvd., Suite 105",
-    "addressLocality": "Port St. Lucie",
-    "addressRegion": "FL",
-    "postalCode": "34987",
-    "addressCountry": "US"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.solo-secure.com/#organization",
+      "name": "Solo Secure Technologies USA, Inc.",
+      "alternateName": [
+        "Solo Secure USA",
+        "Solo Secure"
+      ],
+      "url": "https://www.solo-secure.com/",
+      "logo": "https://www.solo-secure.com/apple-touch-icon.png",
+      "image": "https://www.solo-secure.com/og-image.jpg",
+      "description": "US business of the Solo Secure Group. Solar-powered mobile surveillance units and the Tower OS fleet platform, sold through approved partners across the United States.",
+      "email": "contactus@solosecure.group",
+      "telephone": "+1-561-293-7022",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "12070 SW Tom Mackie Blvd., Suite 105",
+        "addressLocality": "Port St. Lucie",
+        "addressRegion": "FL",
+        "postalCode": "34987",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+1-561-293-7022",
+          "email": "contactus@solosecure.group",
+          "areaServed": "US",
+          "availableLanguage": "en-US"
+        }
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Solo Secure Group Limited",
+        "url": "https://www.solosecure.tech/"
+      },
+      "member": [
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Founder and Chief Innovation Officer",
+          "member": {
+            "@type": "Person",
+            "name": "Aaron Eastwood"
+          }
+        },
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Chief Operating Officer, North America",
+          "member": {
+            "@type": "Person",
+            "name": "Ryan Bach"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/company/100656950/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.solo-secure.com/#website",
+      "url": "https://www.solo-secure.com/",
+      "name": "Solo Secure USA",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://www.solo-secure.com/#organization"
+      }
+    }
+  ]
 }
 </script>
 <style>
