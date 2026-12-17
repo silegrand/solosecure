@@ -203,6 +203,39 @@ footer{padding:56px var(--pad) 32px;border-top:1px solid rgba(255,255,255,.12)}
   .stat .v{font-size:26px}
 }
 
+
+/* light sections, matching solosecure.tech: white (--bg) and grey (--surface #EAEAEA) */
+section.light,section.surface{color:#000;border-top:0}
+section.light{background:#FFFFFF}
+section.surface{background:#EAEAEA}
+section.light .lbl,section.surface .lbl{color:#545454}
+section.light .lbl.accent,section.surface .lbl.accent{color:#C96A12}
+section.light p.intro,section.surface p.intro,section.light .tiers,section.surface .tiers{color:#2B2B2B}
+section.light .cols3{border-top-color:rgba(0,0,0,.15)}
+section.light .col{border-right-color:rgba(0,0,0,.15)}
+section.light .col p{color:#2B2B2B}
+section.light .range-img{border-color:rgba(0,0,0,.15)}
+section.light .pbtn{color:#000;border-color:rgba(0,0,0,.4)}
+section.light .pbtn:hover{border-color:#000;background:rgba(0,0,0,.05)}
+section.light .pbtn.solid{background:#000;color:#fff;border-color:#000}
+section.light .pbtn.solid:hover{background:#2B2B2B}
+section.surface .btn.solid{background:#000;color:#fff;border-color:#000}
+section.surface .btn.solid:hover{background:#2B2B2B}
+section.surface .partner-cta small{color:#545454}
+section.surface .tech{border-top-color:rgba(0,0,0,.15)}
+section.surface .tech-row img{filter:invert(1);opacity:.85}
+section.surface .tech-row p{color:#2B2B2B}
+section.light .person{border-top-color:rgba(0,0,0,.15)}
+section.light .person figure{border-color:rgba(0,0,0,.15)}
+section.light .role{color:#545454}
+section.light .person p:not(.role){color:#2B2B2B}
+@media (max-width:900px){
+  section.light .col,section.light .col+.col{border-bottom-color:rgba(0,0,0,.15)}
+}
+@media (max-width:560px){
+  section.surface .split > div + div{border-top-color:rgba(0,0,0,.15)}
+}
+
 /* mobile action bar */
 .mbar{display:none}
 @media (max-width:760px){
@@ -277,7 +310,7 @@ footer{padding:56px var(--pad) 32px;border-top:1px solid rgba(255,255,255,.12)}
     </div>
   </section>
 
-  <section class="band" aria-labelledby="range-title">
+  <section class="band light" aria-labelledby="range-title">
     <div class="inner">
       <p class="lbl accent">The range</p>
       <h2 id="range-title">Solar powered. Off grid. Managed remotely.</h2>
@@ -315,7 +348,7 @@ footer{padding:56px var(--pad) 32px;border-top:1px solid rgba(255,255,255,.12)}
     </div>
   </section>
 
-  <section class="band" aria-labelledby="os-title">
+  <section class="band surface" aria-labelledby="os-title">
     <div class="inner split">
       <div>
         <p class="lbl accent">Tower OS</p>
@@ -343,7 +376,7 @@ footer{padding:56px var(--pad) 32px;border-top:1px solid rgba(255,255,255,.12)}
     </div>
   </section>
 
-  <section class="band" aria-labelledby="lead-title">
+  <section class="band light" aria-labelledby="lead-title">
     <div class="inner">
       <p class="lbl accent">Leadership</p>
       <h2 id="lead-title">The people behind Solo.</h2>
