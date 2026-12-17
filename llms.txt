@@ -23,7 +23,7 @@ This is the US website for Solo Secure. For the UK, Europe and other regions, us
 
 ## Products
 
-- [Pro Tower](https://www.solo-secure.com/solo-pro-tower-datasheet-us.pdf): Solo's most modular mobile surveillance unit. About 198 lb (90 kg) with a 10 ft (3 m) mast, deployable by one person in under 20 minutes.
+- [Pro Tower](https://www.solo-secure.com/solo-pro-tower-datasheet-us.pdf): Solo's most modular mobile surveillance unit. About 200 lb (90 kg) with a 10 ft (3 m) mast, deployable by one person in under 20 minutes.
 - Elite Tower: a mid-height unit with a 13 ft (4 m) mast, four Solo EcoSight AI cameras and a talk-down horn. Datasheet available on request.
 - [Ultra Tower](https://www.solo-secure.com/solo-ultra-tower-datasheet-us.pdf): Solo's largest unit, with a 16 ft (5 m) mast for wide sites that need height and presence.
 - Tower OS: the platform that manages a fleet of towers, covering power, cameras, AI alarms and engineers in one place.
