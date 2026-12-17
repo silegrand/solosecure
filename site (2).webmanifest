@@ -1,0 +1,14 @@
+{
+  "name": "Solo Secure USA",
+  "short_name": "Solo USA",
+  "description": "Solar-powered mobile surveillance units and the Tower OS platform, from Port St. Lucie, Florida.",
+  "lang": "en-US",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
