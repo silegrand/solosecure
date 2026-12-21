@@ -334,8 +334,8 @@ section.light .person p:not(.role){color:#2B2B2B}
 .aud p{font-size:15px;line-height:1.5;color:#2B2B2B}
 .aud .pbtn{margin-top:auto;color:#000;border-color:rgba(0,0,0,.6)}
 .aud .pbtn:hover{border-color:#000;background:rgba(0,0,0,.05)}
-.aud p + .pbtn{margin-top:22px}
-.aud .push{flex:1}
+.aud .push{flex:1;min-height:28px}
+.aud .pbtn{width:100%;min-height:46px;margin-top:0}
 @media (max-width:1100px){.aud{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.aud{grid-template-columns:1fr}}
 
@@ -424,7 +424,7 @@ html{scroll-behavior:smooth}
 section.light .pbody .pbtn{color:#000;border-color:rgba(0,0,0,.6)}
 section.light .pbody .pbtn.solid{background:#000;color:#fff;border-color:#000}
 @media (max-width:900px){.pcards{grid-template-columns:1fr}.pimg{aspect-ratio:16/9}}
-.shot{margin:48px 0 0;border:1px solid rgba(255,255,255,.2)}
+.shot{margin:48px auto 0;max-width:1180px;border:1px solid rgba(255,255,255,.2)}
 .shot img{width:100%;height:auto}
 .shot figcaption{font-size:13px;line-height:1.5;color:rgba(255,255,255,.7);padding:12px 16px;border-top:1px solid rgba(255,255,255,.2)}
 @media (max-width:560px){.top{padding:12px var(--pad)}.top img{height:22px}.hero{padding-top:56px;min-height:auto}.sectors ul{justify-content:flex-start;gap:8px 20px}}
@@ -478,7 +478,6 @@ section.light .pbody .pbtn.solid{background:#000;color:#fff;border-color:#000}
     </div>
   </section>
 
-  <div class="sectors" role="region" aria-label="Sectors Solo protects"><ul><li>Construction</li><li>Utilities</li><li>Rail</li><li>Highways</li><li>Energy storage</li><li>Events</li><li>Government</li></ul></div>
 
   <section class="band light" id="approach" aria-labelledby="approach-title">
     <div class="inner">
@@ -595,7 +594,7 @@ section.light .pbody .pbtn.solid{background:#000;color:#fff;border-color:#000}
       <h2 id="os-title">Every tower. Every site. One view.</h2>
       <p class="intro">Tower OS is the management layer behind the fleet. Power, cameras, alarms and engineering for every tower, in one web dashboard and app. It isn't tied to our hardware. Other makers' towers can join through the Ajax, Teltonika and Victron equipment they already carry.</p>
       <figure class="shot">
-        <picture><source type="image/webp" srcset="/assets/toweros-dashboard.webp"><img src="/assets/toweros-dashboard.jpg" width="1400" height="758" loading="lazy" decoding="async" alt="Tower OS tower dashboard showing battery, solar, load, weather, arm state and live camera pictures with AI detections"></picture>
+        <picture><source type="image/webp" srcset="/assets/toweros-dashboard.webp 1400w, /assets/toweros-dashboard-2x.webp 2800w" sizes="(min-width:1280px) 1180px, 100vw"><img src="/assets/toweros-dashboard.jpg" width="1400" height="758" loading="lazy" decoding="async" alt="Tower OS tower dashboard showing battery, solar, load, weather, arm state and live camera pictures with AI detections"></picture>
         <figcaption>The Tower OS tower dashboard. Battery, solar, load, weather, arm state and camera pictures for one tower.</figcaption>
       </figure>
       <div class="features">
@@ -611,6 +610,7 @@ section.light .pbody .pbtn.solid{background:#000;color:#fff;border-color:#000}
       </div>
       <div class="os-cta">
         <a class="btn solid" href="#contact" data-type="" data-interest="Tower OS">Ask for a Tower OS demo &rarr;</a>
+        <a class="btn ghost" href="solo-tower-os-brochure-us.pdf" target="_blank" rel="noopener">Download the brochure (PDF)</a>
       </div>
     </div>
   </section>
