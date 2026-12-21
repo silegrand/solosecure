@@ -26,7 +26,18 @@ This is the US website for Solo Secure. For the UK, Europe and other regions, us
 - [Pro Tower](https://www.solo-secure.com/solo-pro-tower-datasheet-us.pdf): Solo's most modular mobile surveillance unit. About 200 lb (90 kg) with a 10 ft (3 m) mast, deployable by one person in under 20 minutes.
 - Elite Tower: a mid-height unit with a 13 ft (4 m) mast, four Solo EcoSight AI cameras and a talk-down horn. Datasheet available on request.
 - [Ultra Tower](https://www.solo-secure.com/solo-ultra-tower-datasheet-us.pdf): Solo's largest unit, with a 16 ft (5 m) mast for wide sites that need height and presence.
-- Tower OS: the platform that manages a fleet of towers, covering power, cameras, AI alarms and engineers in one place.
+- Tower OS: the fleet platform for power, cameras, alarms and engineering across every tower, in a web dashboard and app. Live features include 24/7 health checks, a 48-hour battery and solar outlook, GPS and serial-number asset tracking, remote arm, disarm and test, live view and playback (Solo EcoSight, Ajax and ONVIF cameras) and engineering jobs. Other makers' towers can join through their Ajax, Teltonika and Victron equipment. Solo Vision AI, staged talk-down and control-room alarm delivery (SIA DC-09, SIP, API) are on trial.
+
+## Positioning
+
+- More coverage. Less logistics. Smarter operations.
+- Modular towers rather than trailer-based units: the Pro Tower needs no specialist plant, lift team or external power.
+- Designed to lower the cost of running a rental fleet through fewer vehicles per job, less crew time, fewer wasted site visits and faster turnaround.
+
+## Partner program
+
+- Gold: wholesale hardware pricing, co-branded collateral, field-engineer training through Solo Academy, direct fulfillment, a path to Platinum.
+- Platinum (by invitation): everything in Gold plus priority allocation, a co-marketing fund, a direct line to engineering and joint Tier-1 bid support.
 
 ## Key facts
 
