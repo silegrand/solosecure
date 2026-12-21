@@ -34,6 +34,10 @@ This is the US website for Solo Secure. For the UK, Europe and other regions, us
 - Modular towers rather than trailer-based units: the Pro Tower needs no specialist plant, lift team or external power.
 - Designed to lower the cost of running a rental fleet through fewer vehicles per job, less crew time, fewer wasted site visits and faster turnaround.
 
+## Documents
+
+- [Tower OS brochure, US edition (PDF)](https://www.solo-secure.com/solo-tower-os-brochure-us.pdf): 30 pages on Tower OS, Solo AI, Virtual Response, packages and partner options.
+
 ## Partner program
 
 - Gold: wholesale hardware pricing, co-branded collateral, field-engineer training through Solo Academy, direct fulfillment, a path to Platinum.
